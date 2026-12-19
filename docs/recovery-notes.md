@@ -84,10 +84,10 @@ Foto asli diputar, dipotong dan sedikit disesuaikan pencahayaannya agar mudah di
 
 Nama repository `AquaFeed-IoT-Based-Automatic-Fish-Feeder`.
 
-Deskripsi singkat dalam bahasa Inggris untuk portofolio:
+Deskripsi singkat untuk portofolio:
 
-> ESP32-powered automatic fish feeder with Telegram remote control, DS3231 scheduling, a stepper-driven 3D-printed dispenser, and portion-count monitoring.
+> Sistem pemberi pakan ikan otomatis berbasis ESP32 dan IoT dengan kendali jarak jauh melalui Telegram, penjadwalan RTC DS3231, dispenser cetak 3D yang digerakkan motor stepper, serta pemantauan jumlah pemberian pakan.
 
 Topik repository yang relevan: `esp32`, `arduino`, `iot`, `telegram-bot`, `fish-feeder`, `ds3231`, `stepper-motor`, `3d-printing`.
 
-Tambahkan nama kedua anggota tim ke bagian Credits dan tentukan lisensi bersama sebelum mempublikasikan proyek. Isi folder `IWAKPEYEK-portfolio` telah disusun untuk menjadi root repository GitHub.
+Tambahkan nama kedua anggota tim ke bagian Kredit dan tentukan lisensi bersama sebelum mempublikasikan proyek. Isi folder `IWAKPEYEK-portfolio` telah disusun untuk menjadi root repository GitHub.
