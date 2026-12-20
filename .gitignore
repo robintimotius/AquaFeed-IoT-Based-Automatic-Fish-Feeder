@@ -1,6 +1,0 @@
-secrets.h
-.pio/
-build/
-*.elf
-*.bin
-*.hex
